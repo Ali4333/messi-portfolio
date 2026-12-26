@@ -13,7 +13,7 @@ import {
   sanitizeModelAnswer
 } from "./chat-policy.js";
 
-const HOST = process.env.HOST || "127.0.0.1";
+const HOST = process.env.HOST || "0.0.0.0";
 const PORT = Number(process.env.PORT || 3000);
 const MAX_BODY_BYTES = 4096;
 const MAX_QUESTION_LENGTH = 240;
